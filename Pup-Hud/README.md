@@ -1,4 +1,4 @@
-# Pup-Hud (Debuff Fix)
+# Pup-Hud
 
 Download: [Pup-Hud.rar](../Pup-Hud.rar)
 
